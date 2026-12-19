@@ -1,6 +1,4 @@
-﻿#if BeatSaber
-extern alias BeatSaber;
-using BeatSaber::UnityEngine;
+﻿using UnityEngine;
 
 namespace BeatSaberPlaylistsLib
 {
@@ -58,4 +56,3 @@ namespace BeatSaberPlaylistsLib
         }
     }
 }
-#endif

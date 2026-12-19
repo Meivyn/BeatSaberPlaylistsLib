@@ -1,5 +1,4 @@
-﻿extern alias BeatSaber;
-using BeatSaber::UnityEngine;
+﻿using UnityEngine;
 using System;
 
 namespace BeatSaberPlaylistsLib.Types

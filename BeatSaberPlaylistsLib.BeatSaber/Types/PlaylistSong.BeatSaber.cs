@@ -1,6 +1,4 @@
-﻿#if BeatSaber
-extern alias BeatSaber;
-using System;
+﻿using System;
 using System.Runtime.Serialization;
 
 namespace BeatSaberPlaylistsLib.Types
@@ -8,11 +6,11 @@ namespace BeatSaberPlaylistsLib.Types
     public abstract partial class PlaylistSong : IPlaylistSong
     {
         [NonSerialized]
-        private BeatSaber::BeatmapLevel? _beatmapLevel;
+        private BeatmapLevel? _beatmapLevel;
 
         ///<inheritdoc/>
         [IgnoreDataMember]
-        public BeatSaber::BeatmapLevel? BeatmapLevel
+        public BeatmapLevel? BeatmapLevel
         {
             get
             {
@@ -40,5 +38,3 @@ namespace BeatSaberPlaylistsLib.Types
 #pragma warning restore CS1591 // Missing XML comment for publicly visible type or member
     }
 }
-
-#endif

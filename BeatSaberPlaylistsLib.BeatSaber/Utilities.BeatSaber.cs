@@ -1,14 +1,10 @@
-﻿#if BeatSaber
-extern alias BeatSaber;
-using BeatSaber::UnityEngine;
+﻿using UnityEngine;
 using System;
 using System.Drawing;
 using System.Drawing.Imaging;
 using System.IO;
 using IPA.Loader;
 using Graphics = System.Drawing.Graphics;
-using System.Linq;
-using System.Threading;
 
 namespace BeatSaberPlaylistsLib
 {
@@ -87,7 +83,7 @@ namespace BeatSaberPlaylistsLib
         /// </summary>
         /// <param name="previewBeatmapLevel"></param>
         /// <returns></returns>
-        public static Stream? GetStreamFromBeatmap(BeatSaber::BeatmapLevel? beatmapLevel)
+        public static Stream? GetStreamFromBeatmap(BeatmapLevel? beatmapLevel)
         {
             if (beatmapLevel is { hasPrecalculatedData: false } && SongCore.Collections.GetLoadedSaveData(beatmapLevel.levelID) is { standardLevelInfoSaveData: not null } loadedSaveData)
             {
@@ -147,4 +143,3 @@ namespace BeatSaberPlaylistsLib
         }
     }
 }
-#endif

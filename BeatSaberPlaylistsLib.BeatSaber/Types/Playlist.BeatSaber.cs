@@ -1,6 +1,4 @@
-﻿#if BeatSaber
-extern alias BeatSaber;
-using BeatSaber::UnityEngine;
+﻿using UnityEngine;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -211,12 +209,12 @@ namespace BeatSaberPlaylistsLib.Types
         /// <summary>
         /// BeatmapLevelPack ID.
         /// </summary>
-        public string ID => BeatSaber.CustomLevelLoader.kCustomLevelPackPrefixId + playlistID;
+        public string ID => CustomLevelLoader.kCustomLevelPackPrefixId + playlistID;
 
         /// <summary>
-        /// Returns a new array of PlaylistSongs (cast as <see cref="BeatSaber::BeatmapLevel"/>) in this playlist.
+        /// Returns a new array of PlaylistSongs (cast as <see cref="BeatmapLevel"/>) in this playlist.
         /// </summary>
-        public BeatSaber::BeatmapLevel[] BeatmapLevels
+        public BeatmapLevel[] BeatmapLevels
         {
             get
             {
@@ -229,7 +227,7 @@ namespace BeatSaberPlaylistsLib.Types
         }
 
         /// <inheritdoc/>
-        public IPlaylistSong? Add(BeatSaber::BeatmapLevel beatmapLevel, BeatSaber::BeatmapKey? beatmapKey = null)
+        public IPlaylistSong? Add(BeatmapLevel beatmapLevel, BeatmapKey? beatmapKey = null)
         {
             if (beatmapLevel == null)
                 return null;
@@ -317,4 +315,3 @@ namespace BeatSaberPlaylistsLib.Types
         #endregion
     }
 }
-#endif

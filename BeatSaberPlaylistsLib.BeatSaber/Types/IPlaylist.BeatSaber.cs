@@ -1,7 +1,4 @@
-﻿#if BeatSaber
-extern alias BeatSaber;
-
-namespace BeatSaberPlaylistsLib.Types
+﻿namespace BeatSaberPlaylistsLib.Types
 {
     /// <summary>
     /// Interface for a playlist.
@@ -16,20 +13,18 @@ namespace BeatSaberPlaylistsLib.Types
         PlaylistLevelPack PlaylistLevelPack { get; }
 
         /// <summary>
-        /// The <see cref="BeatSaber::BeatmapLevel"/>s associated with this playlist.
+        /// The <see cref="BeatmapLevel"/>s associated with this playlist.
         /// </summary>
-        BeatSaber::BeatmapLevel[] BeatmapLevels { get; }
+        BeatmapLevel[] BeatmapLevels { get; }
 
         /// <summary>
-        /// Adds the <see cref="ISong"/> to the playlist. 
-        /// Does nothing if <see cref="AllowDuplicates"/> is false and the song is already in the playlist. 
+        /// Adds the <see cref="ISong"/> to the playlist.
+        /// Does nothing if <see cref="AllowDuplicates"/> is false and the song is already in the playlist.
         /// Converts the <see cref="ISong"/> if needed.
         /// </summary>
         /// <param name="beatmapLevel"></param>
         /// <param name="beatmapKey"></param>
         /// <returns>The added IPlaylistSong, null if nothing was added.</returns>
-        IPlaylistSong? Add(BeatSaber::BeatmapLevel beatmapLevel, BeatSaber::BeatmapKey? beatmapKey = null);
+        IPlaylistSong? Add(BeatmapLevel beatmapLevel, BeatmapKey? beatmapKey = null);
     }
 }
-
-#endif

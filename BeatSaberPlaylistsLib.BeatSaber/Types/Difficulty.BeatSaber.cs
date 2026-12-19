@@ -1,9 +1,4 @@
-﻿#if BeatSaber
-extern alias BeatSaber;
-using Newtonsoft.Json;
-using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Newtonsoft.Json;
 
 namespace BeatSaberPlaylistsLib.Types
 {
@@ -18,9 +13,9 @@ namespace BeatSaberPlaylistsLib.Types
         /// Returns the int '99' if an invalid difficulty is set.
         /// </summary>
         [JsonIgnore]
-        public BeatSaber.BeatmapDifficulty BeatmapDifficulty
+        public BeatmapDifficulty BeatmapDifficulty
         {
-            get => (BeatSaber.BeatmapDifficulty)DifficultyValue;
+            get => (BeatmapDifficulty)DifficultyValue;
             set
             {
                 Name = value.ToString();
@@ -28,4 +23,3 @@ namespace BeatSaberPlaylistsLib.Types
         }
     }
 }
-#endif

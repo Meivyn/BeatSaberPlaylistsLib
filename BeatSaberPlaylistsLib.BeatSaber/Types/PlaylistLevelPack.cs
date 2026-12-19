@@ -1,12 +1,11 @@
-﻿extern alias BeatSaber;
-using System.Text.RegularExpressions;
+﻿using System.Text.RegularExpressions;
 
 namespace BeatSaberPlaylistsLib.Types
 {
     /// <summary>
     /// Represents a playlist-based level pack.
     /// </summary>
-    public class PlaylistLevelPack : BeatSaber::BeatmapLevelPack
+    public class PlaylistLevelPack : BeatmapLevelPack
     {
         /// <summary>
         /// The playlist associated with this collection of levels.
@@ -14,7 +13,7 @@ namespace BeatSaberPlaylistsLib.Types
         public IPlaylist playlist { get; }
 
         internal PlaylistLevelPack(IPlaylist playlist)
-            : base(playlist.ID, Regex.Replace(playlist.Title, @"\t|\n|\r", " "), Regex.Replace(playlist.Title, @"\t|\n|\r", " "), null, null, BeatSaber::PackBuyOption.Default, playlist.BeatmapLevels, BeatSaber::PlayerSensitivityFlag.Unknown)
+            : base(playlist.ID, Regex.Replace(playlist.Title, @"\t|\n|\r", " "), Regex.Replace(playlist.Title, @"\t|\n|\r", " "), null, null, PackBuyOption.Default, playlist.BeatmapLevels, PlayerSensitivityFlag.Unknown)
         {
             this.playlist = playlist;
         }
