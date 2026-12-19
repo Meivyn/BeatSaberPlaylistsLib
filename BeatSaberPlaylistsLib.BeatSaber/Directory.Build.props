@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+
+  <PropertyGroup>
+    <BeatSaberOutputType>Library</BeatSaberOutputType>
+    <PackageId>BeatSaberPlaylistsLib</PackageId>
+    <Title>BeatSaberPlaylistsLib</Title>
+    <Authors>Zingabopp</Authors>
+    <Version>1.7.3</Version>
+    <GameVersion>1.37.4</GameVersion>
+    <Description>A library for Beat Saber mods to interact with playlists.</Description>
+    <RepositoryUrl>https://github.com/Meivyn/BeatSaberPlaylistsLib</RepositoryUrl>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <DependsOn Include="BSIPA" Version="^4.3.8" />
+    <DependsOn Include="SongCore" Version="^3.14.8" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <RequiredFile Include="Libs/BeatSaberPlaylistsLib.dll" />
+  </ItemGroup>
+
+</Project>
