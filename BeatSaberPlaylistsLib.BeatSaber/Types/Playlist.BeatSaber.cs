@@ -238,7 +238,7 @@ namespace BeatSaberPlaylistsLib.Types
             {
                 Difficulty difficulty = new Difficulty() {
                     BeatmapDifficulty = beatmapKey.Value.difficulty,
-                    Characteristic = beatmapKey.Value.beatmapCharacteristic.serializedName,
+                    Characteristic = beatmapKey.Value.characteristic.SerializedName(),
                 };
                 song.Difficulties = new List<Difficulty> { difficulty };
             }
