@@ -7,7 +7,7 @@
     <Title>BeatSaberPlaylistsLib</Title>
     <Authors>Zingabopp</Authors>
     <Version>1.7.3</Version>
-    <GameVersion>1.44.2</GameVersion>
+    <GameVersion>1.45.3</GameVersion>
     <Description>A library for Beat Saber mods to interact with playlists.</Description>
     <RepositoryUrl>https://github.com/Meivyn/BeatSaberPlaylistsLib</RepositoryUrl>
   </PropertyGroup>
